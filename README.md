@@ -3,6 +3,7 @@ API REST: Gerenciador de Tarefas (To-Do List)
 
 Este projeto implementa uma API RESTful completa para o gerenciamento de tarefas, conforme solicitado no trabalho prático, utilizando o ecossistema Spring Boot. A API segue o padrão CRUD (Create, Read, Update, Delete) com persistência de dados em um banco **PostgreSQL**.
 
+ALUNOS : BERNARDO DE LIMA DA SILVA, PEDRO HOLTMAN, VICENTE CAPRI
 
 [VIDEO DO SISTEMA FUNCIONANDO](https://youtu.be/lGoTrU--vXs)
 
